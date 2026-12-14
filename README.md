@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Jerome 👋
 
-<!--
-**jeromerenard/jeromerenard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and builder based in Los Angeles, originally from Liège, Belgium. I write the code myself.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Spatial audio engineering for physical ai
+
+## Background
+
+- About 20 years in sound engineering, music and live entertainment (Universal Music Group, Live Nation), across creative, technical and operational roles
+- Degree in computer science, electrical engineering, electronics and automation
+- Master in sound engineering
+- Built a precision sensor network during an internship at the European Space Agency
+
+## What I work on
+
+AI agents · LLM pipelines · product engineering · audio tech
+
+## Find me
+
+- 💼 [LinkedIn](https://linkedin.com/in/renardjerome)
+- ✉️ info@jerome-renard.com
