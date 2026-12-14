@@ -1,6 +1,6 @@
-# Hi, I'm Jerome 👋
+# Hi, I'm Jerome
 
-Founder and builder based in Los Angeles, originally from Liège, Belgium. I write the code myself.
+Founder and builder based in Los Angeles, originally from Belgium.
 
 ## What I'm building
 
